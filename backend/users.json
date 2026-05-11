@@ -1,0 +1,93 @@
+[
+    {
+        "id": "1",
+        "name": "John Doe",
+        "email": "email1@gmail.com",
+        "password": "email1",
+        "posts": [
+            {
+                "id": "1",
+                "title": "Post 1",
+                "content": "Content 1",
+                "author": "John Doe"
+            }
+        ]
+    },
+    {
+        "id": "2",
+        "name": "John Doe",
+        "email": "email2@gmail.com",
+        "password": "email2",
+        "posts": [
+            {
+                "id": "1",
+                "title": "Post 1",
+                "content": "Content 1",
+                "author": "John Doe"
+            }
+        ]
+    },
+    {
+        "id": "3",
+        "name": "John Doe",
+        "email": "email3@gmail.com",
+        "password": "email3",
+        "posts": [
+            {
+                "id": "1",
+                "title": "Post 1",
+                "content": "Content 1",
+                "author": "John Doe"
+            }
+        ]
+    },
+    {
+        "id": "4",
+        "name": "John Doe",
+        "email": "email4@gmail.com",
+        "password": "email4",
+        "posts": [
+            {
+                "id": "1",
+                "title": "Post 1",
+                "content": "Content 1",
+                "author": "John Doe"
+            }
+        ]
+    },
+    {
+        "id": "5",
+        "name": "John Doe",
+        "email": "email5@gmail.com",
+        "password": "email5",
+        "posts": [
+            {
+                "id": "1",
+                "title": "Post 1",
+                "content": "Content 1",
+                "author": "John Doe"
+            }
+        ]
+    },
+    {
+        "id": "6",
+        "name": "John Doe",
+        "email": "email6@gmail.com",
+        "password": "email6",
+        "posts": [
+            {
+                "id": "1",
+                "title": "Post 1",
+                "content": "Content 1",
+                "author": "John Doe"
+            }
+        ]
+    },
+    {
+        "id": "7",
+        "name": "ynsel",
+        "email": "ynselM1233@gmail.com",
+        "password": "123456789",
+        "posts": []
+    }
+]
