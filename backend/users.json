@@ -1,9 +1,9 @@
 [
     {
         "id": "1",
-        "name": "John Doe",
-        "email": "email1@gmail.com",
-        "password": "email1",
+        "name": "ynsel",
+        "email": "ynsel@gmail.com",
+        "password": "ynsel",
         "posts": [
             {
                 "id": "1",
@@ -15,9 +15,9 @@
     },
     {
         "id": "2",
-        "name": "John Doe",
-        "email": "email2@gmail.com",
-        "password": "email2",
+        "name": "faska",
+        "email": "faska@gmail.com",
+        "password": "faska",
         "posts": [
             {
                 "id": "1",
@@ -29,9 +29,9 @@
     },
     {
         "id": "3",
-        "name": "John Doe",
-        "email": "email3@gmail.com",
-        "password": "email3",
+        "name": "moh",
+        "email": "moh@gmail.com",
+        "password": "moh",
         "posts": [
             {
                 "id": "1",
@@ -43,9 +43,9 @@
     },
     {
         "id": "4",
-        "name": "John Doe",
-        "email": "email4@gmail.com",
-        "password": "email4",
+        "name": "ilyas",
+        "email": "ilyas@gmail.com",
+        "password": "ilyas",
         "posts": [
             {
                 "id": "1",
@@ -57,9 +57,9 @@
     },
     {
         "id": "5",
-        "name": "John Doe",
-        "email": "email5@gmail.com",
-        "password": "email5",
+        "name": "abdo",
+        "email": "abdo@gmail.com",
+        "password": "abdo",
         "posts": [
             {
                 "id": "1",
@@ -71,9 +71,9 @@
     },
     {
         "id": "6",
-        "name": "John Doe",
-        "email": "email6@gmail.com",
-        "password": "email6",
+        "name": "5dijo",
+        "email": "5dijo@gmail.com",
+        "password": "5dijo",
         "posts": [
             {
                 "id": "1",
@@ -85,9 +85,16 @@
     },
     {
         "id": "7",
-        "name": "ynsel",
-        "email": "ynselM1233@gmail.com",
-        "password": "123456789",
-        "posts": []
+        "name": "aicha",
+        "email": "aicha@gmail.com",
+        "password": "aicha",
+        "posts": [
+            {
+                "id": "1",
+                "title": "Post 1",
+                "content": "Content 1",
+                "author": "John Doe"
+            }
+        ]
     }
 ]
